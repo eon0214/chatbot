@@ -1,0 +1,6 @@
+{
+  "name": "인문대학 전공 학사 안내",
+  "description": "인문대 학생들을 위한 전공별 졸업요건, 복수전공, 수강신청 및 학사 규정 AI 안내 챗봇",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
